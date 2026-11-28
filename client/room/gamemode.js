@@ -1,6 +1,6 @@
 //var System = importNamespace('System');
 import * as basic from 'pixel_combats/basic';
-import { room, BreackGraph } from 'pixel_combats/room';
+import * as room from 'pixel_combats/room';
 import * as teams from './default_teams.js';
 
 // опции
@@ -41,9 +41,6 @@ inventory.Secondary.Value = false;
 inventory.Melee.Value = true;
 inventory.Explosive.Value = false;
 inventory.Build.Value = false;
-
-// убераем возможность сломать блоки
-room.BreackGraph.OnlyPlayerBlocksDmg = true;
 
 // создаем команду
 const blueTeam = teams.create_team_blue();
