@@ -1,6 +1,6 @@
 //var System = importNamespace('System');
 import * as basic from 'pixel_combats/basic';
-import * as {room, BreackGraph} from 'pixel_combats/room';
+import {room, BreackGraph} from 'pixel_combats/room';
 import * as teams from './default_teams.js';
 
 // опции
