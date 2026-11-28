@@ -43,7 +43,7 @@ inventory.Explosive.Value = false;
 inventory.Build.Value = false;
 
 // убераем возможность сломать блоки
-BreackGraph.OnlyPlayerBlocksDmg = true;
+room.BreackGraph.OnlyPlayerBlocksDmg = true;
 
 // создаем команду
 const blueTeam = teams.create_team_blue();
