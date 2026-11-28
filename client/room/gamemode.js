@@ -33,7 +33,7 @@ const MAP_ROTATION = room.GameMode.Parameters.GetBool("MapRotation");
 room.Properties.GetContext().GameModeName.Value = "GameModes/Parcour";
 room.Damage.FriendlyFire = false;
 //room.Map.Rotation = MAP_ROTATION;
-room.BreackGraph.OnlyPlayerBlocksDmg = false
+room.BreackGraph.OnlyPlayerBlocksDmg = true
 room.BreackGraph.WeakBlocks = room.GameMode.Parameters.GetBool("LoosenBlocks");
 
 inventory.Main.Value = false;
