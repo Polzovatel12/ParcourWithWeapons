@@ -43,7 +43,7 @@ inventory.Explosive.Value = false;
 inventory.Build.Value = false;
 
 // убераем возможность сломать блоки
-Map.Damage.GetContext().DamageOut.Value = false;
+room.Damage.GetContext().DamageOut.Value = false;
 
 // создаем команду
 const blueTeam = teams.create_team_blue();
