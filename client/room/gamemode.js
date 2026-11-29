@@ -31,7 +31,7 @@ const areaColor = new basic.Color(1, 1, 1, 0);	// цвет зоны
 // параметры режима
 const MAP_ROTATION = room.GameMode.Parameters.GetBool("MapRotation");
 room.Properties.GetContext().GameModeName.Value = "GameModes/Parcour";
-room.Damage.FriendlyFire = true;
+room.Damage.GetContext().FriendlyFire.Value = true;
 //room.Map.Rotation = MAP_ROTATION;
 room.BreackGraph.OnlyPlayerBlocksDmg = true
 room.BreackGraph.WeakBlocks = room.GameMode.Parameters.GetBool("LoosenBlocks");
